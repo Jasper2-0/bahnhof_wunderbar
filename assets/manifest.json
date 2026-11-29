@@ -1,0 +1,928 @@
+{
+ "textures": {
+  "verdana.png": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 1,
+   "sha256": "209ef7b35df70ef094cdc548c24aed80c8b181853e32f40538c14f6183ec5a0e",
+   "file": "tex/209ef7b35df70ef0.z"
+  },
+  "rnl_probe.jpg": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "0da217e89ad7bf4fe0be96b82b5bb712b6cb94cc3488590eeb24eb1add52ab5e",
+   "file": "tex/0da217e89ad7bf4f.z"
+  },
+  ".\\misc\\loading.png": {
+   "width": 1280,
+   "height": 960,
+   "format": 21,
+   "levels": 1,
+   "sha256": "7ec893a8b3fd8f3b2350703c6fc2b95fa5608b555fb9aa77f063e58cc1b5da47",
+   "file": "tex/7ec893a8b3fd8f3b.z"
+  },
+  ".\\misc\\wunderbar.png": {
+   "width": 512,
+   "height": 100,
+   "format": 21,
+   "levels": 1,
+   "sha256": "a5fc8c723a066f64ea8e4885b988f5452fe96a3abab38dd73db30fb22181d680",
+   "file": "tex/a5fc8c723a066f64.z"
+  },
+  ".\\misc\\greet1.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "882b1ebf189e84f875bbde69f065b2d614109a3e15d6c58baf3a050e3ceab1eb",
+   "file": "tex/882b1ebf189e84f8.z"
+  },
+  ".\\misc\\greet2.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "6840f1dcd01aa723bd2304c16dff5c8913a217c618098ca6a23655e40c23d803",
+   "file": "tex/6840f1dcd01aa723.z"
+  },
+  ".\\misc\\greet3.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "04f6b236525b671f0a04305db08617037d3206efc8139de690cbd44ca9801ace",
+   "file": "tex/04f6b236525b671f.z"
+  },
+  ".\\misc\\greet4.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "0c67af6dbe12cffe65cb2f1ac95b7d323c553fc7441ef11bcbe564343df6588a",
+   "file": "tex/0c67af6dbe12cffe.z"
+  },
+  ".\\misc\\greet5.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "90a12fb330d1c9947f64560a908635d690cdd92ccbc34269fb55a6e5872ade40",
+   "file": "tex/90a12fb330d1c994.z"
+  },
+  ".\\misc\\greet6.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "af489dfd5dd0e8d41d4814d9fc3efb0e7fe12322df8de0f356eb4f89e079b791",
+   "file": "tex/af489dfd5dd0e8d4.z"
+  },
+  ".\\misc\\greet7.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "c14f9686384d9fd8d590e4f725d26c53bc37d906bb9c321ff586b58ed5d1848b",
+   "file": "tex/c14f9686384d9fd8.z"
+  },
+  ".\\misc\\greet8.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "0f52d9fd17a6e10f0669b3adabced6f627b146041606035c87135dec8e15281a",
+   "file": "tex/0f52d9fd17a6e10f.z"
+  },
+  ".\\misc\\greet9.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "8f9eda374c01241be20d1f649412f2c3b8388205224db21ee32d236a02d0ed90",
+   "file": "tex/8f9eda374c01241b.z"
+  },
+  ".\\misc\\greet10.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "d369abed3ddc7f4e215282fce3a40eb162115d19c3f97b2fcb942e7b6204f671",
+   "file": "tex/d369abed3ddc7f4e.z"
+  },
+  ".\\misc\\greet11.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "82aa49e9b6be5e8498ad147f6437734edca88031b12136071ab0efa812f63a27",
+   "file": "tex/82aa49e9b6be5e84.z"
+  },
+  ".\\misc\\greet12.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "37e5f905f611bd93ecd3a19cea1a2b3d22fa60e6642d039fdcf20c0f6b9427c2",
+   "file": "tex/37e5f905f611bd93.z"
+  },
+  ".\\misc\\greet13.png": {
+   "width": 256,
+   "height": 40,
+   "format": 21,
+   "levels": 1,
+   "sha256": "f1ffae8f6f7226569f84a798bdd99a506612ee5e22d368fb0608dd03bee34b2e",
+   "file": "tex/f1ffae8f6f722656.z"
+  },
+  "arial.png": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 1,
+   "sha256": "b6013cda7cd9a2cfbe86f2a1d550eabbbb60fdb509817cfba31a78c46180c1e5",
+   "file": "tex/b6013cda7cd9a2cf.z"
+  },
+  "console.jpg": {
+   "width": 32,
+   "height": 32,
+   "format": 21,
+   "levels": 6,
+   "sha256": "2bfd2e357e61711efe83c83c30b53b3b701891f40e2ff1b59beaaeb72d782b59",
+   "file": "tex/2bfd2e357e61711e.z"
+  },
+  "019metal.jpg": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "41a2dd3febbae833fc2bd8852081410e07b42d723dca03a9799ac756708dcc3f",
+   "file": "tex/41a2dd3febbae833.z"
+  },
+  "040metal.jpg": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "0092ce2dbfc23411c522dfa5c6f10710429a4eb7699c655276477557ecb9bd2a",
+   "file": "tex/0092ce2dbfc23411.z"
+  },
+  "059metal.jpg": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "23f33d6f6207342a5d129b9e2da395e611f24f537c826ae6cce87e34d8cb404d",
+   "file": "tex/23f33d6f6207342a.z"
+  },
+  "Ancient.png": {
+   "width": 200,
+   "height": 200,
+   "format": 21,
+   "levels": 8,
+   "sha256": "815e39a650d5c363c665aa8241118b78a7322ec232291af2a3b31c27a4f8a2ae",
+   "file": "tex/815e39a650d5c363.z"
+  },
+  "background.jpg": {
+   "width": 640,
+   "height": 480,
+   "format": 21,
+   "levels": 10,
+   "sha256": "d85872ac37171fe8bdb267f6d436b77b5759869be4dea8533c98da4b0545cae2",
+   "file": "tex/d85872ac37171fe8.z"
+  },
+  "beach_probe.jpg": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "3e5e5281ac890434571d93b9ba9cf4df8676688d1e225f86bc677fd7bcb1cb24",
+   "file": "tex/3e5e5281ac890434.z"
+  },
+  "bruin.png": {
+   "width": 640,
+   "height": 480,
+   "format": 21,
+   "levels": 10,
+   "sha256": "733ef5ccdbb205bb59b8ce6109cac8e67f992dbad97c1949fe78aa0cf13305cd",
+   "file": "tex/733ef5ccdbb205bb.z"
+  },
+  "building_probe.jpg": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "5e84db3fdeecbf11613b59ded157377a7027f81dd1572946494311da5c1e7ebd",
+   "file": "tex/5e84db3fdeecbf11.z"
+  },
+  "campus_probe.jpg": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "bc331b373629055342fcfec292a368f8f5d73d65319763131f84d579b911c0aa",
+   "file": "tex/bc331b3736290553.z"
+  },
+  "circles.png": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "ab1f13a4bda7c3fc3b40d3b5a992dbd1ce56f7bc57afc6082469c350b13b14c7",
+   "file": "tex/ab1f13a4bda7c3fc.z"
+  },
+  "crack_b.png": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "0287390fdfe1f42ecee0d742c28f17ce1b3823f7753402cec4b2bcd01eeb1949",
+   "file": "tex/0287390fdfe1f42e.z"
+  },
+  "crate.png": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "8b473330be557ca400223a9d6e678be7628b72145358c45f9e45437219a3d00f",
+   "file": "tex/8b473330be557ca4.z"
+  },
+  "dier.png": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "a60abf95be210ca73816386f5f821bc31cccde397ad00bb98cf24046cdda51bf",
+   "file": "tex/a60abf95be210ca7.z"
+  },
+  "door.jpg": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "537b6412ba81f5e24e9bfd3e31c285bdfa4f49f33c1a5b7cd52baac91e8f3525",
+   "file": "tex/537b6412ba81f5e2.z"
+  },
+  "door.png": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "9346e26fa7f46537ddd8bb2b0871825cde635a8454e5d6073b247092dc0efa5d",
+   "file": "tex/9346e26fa7f46537.z"
+  },
+  "door2.jpg": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "06936c7b0fe124e3048bd81eb8d68b252e87bbfe902515faa7b43dd67b8b230b",
+   "file": "tex/06936c7b0fe124e3.z"
+  },
+  "door2.png": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "aa1396a2be0560ae42d8fa329378bce7d0c3765bbce4e120fea7fda639272636",
+   "file": "tex/aa1396a2be0560ae.z"
+  },
+  "envmap01.jpg": {
+   "width": 128,
+   "height": 128,
+   "format": 21,
+   "levels": 8,
+   "sha256": "0a35cd8520b6862ffb6d045d69ff4218e2ec35f530daa8012e6ab6b45bc716cf",
+   "file": "tex/0a35cd8520b6862f.z"
+  },
+  "flames.jpg": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "9513cf38c9b740dc0f7018b860ed9d3ecb728fe11da6cc3f4ad34eb63b39270f",
+   "file": "tex/9513cf38c9b740dc.z"
+  },
+  "galileo_probe.jpg": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "b6f217845021f9a20d327299177a90de44dd2fd69f4a7484ef19063091591632",
+   "file": "tex/b6f217845021f9a2.z"
+  },
+  "glyphs.jpg": {
+   "width": 200,
+   "height": 200,
+   "format": 21,
+   "levels": 8,
+   "sha256": "68c129620949c6fe52fea0dce7d763d4683388ef3b1600c3c31bd402bbe51a44",
+   "file": "tex/68c129620949c6fe.z"
+  },
+  "grace_probe.jpg": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "189755423aa21639d486ddb2c7f9d2c51c9399232f52200a2ddef7ad4bbd959c",
+   "file": "tex/189755423aa21639.z"
+  },
+  "grey005.gif": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+   "file": "tex/8a39d2abd3999ab7.z"
+  },
+  "gs_envmap03.jpg": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "60f8389a86664b98a6345bc46701dbdc9988d986bec02021a053520142a2e730",
+   "file": "tex/60f8389a86664b98.z"
+  },
+  "kitchen_probe.jpg": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "e027b3e3ed5b0c37fc3ab11baddf590051b9efc4c08decbae3968fd5d2a28362",
+   "file": "tex/e027b3e3ed5b0c37.z"
+  },
+  "loading.jpg": {
+   "width": 640,
+   "height": 480,
+   "format": 21,
+   "levels": 10,
+   "sha256": "f235ca03dc9cceafcb6576d7f938bf8e0a46d5e0b309662c713dfd2f0a7f9066",
+   "file": "tex/f235ca03dc9cceaf.z"
+  },
+  "n_koralmap.tga": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "f69ba8a4be30ad5cc39153c0f12ef9be84d85dd4258b5ed4e49baae28007cfa5",
+   "file": "tex/f69ba8a4be30ad5c.z"
+  },
+  "o01.png": {
+   "width": 640,
+   "height": 480,
+   "format": 21,
+   "levels": 10,
+   "sha256": "04d8cb3b0fa87b2cb72ebdaa057a32068a26d149f99333bb68f537c60380ea01",
+   "file": "tex/04d8cb3b0fa87b2c.z"
+  },
+  "organ.jpg": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "2c570dc45263f372c9a2b1113944a3ff9cec8b3b2cae62535ba83aeb551d75d6",
+   "file": "tex/2c570dc45263f372.z"
+  },
+  "particle01.jpg": {
+   "width": 32,
+   "height": 32,
+   "format": 21,
+   "levels": 6,
+   "sha256": "e490221bf75fcb5001c5569b2e4e21f065a6db91873624a4fc24cb57dad8017e",
+   "file": "tex/e490221bf75fcb50.z"
+  },
+  "particle02.jpg": {
+   "width": 32,
+   "height": 32,
+   "format": 21,
+   "levels": 6,
+   "sha256": "93e27753fb5a239b489e8d47d271b3a5e1033efdb9859eead9fcd53b1c19dc15",
+   "file": "tex/93e27753fb5a239b.z"
+  },
+  "particle03.jpg": {
+   "width": 32,
+   "height": 32,
+   "format": 21,
+   "levels": 6,
+   "sha256": "a4105b6e1e8a67770b6c776daad39a10e28ede9b918a0d4daf448ca15f850bbf",
+   "file": "tex/a4105b6e1e8a6777.z"
+  },
+  "particle04.jpg": {
+   "width": 64,
+   "height": 64,
+   "format": 21,
+   "levels": 7,
+   "sha256": "86cf7567b11b62f5c5c75b7c4da9f85c6a172b3e07bc1e04fb1aa6d09c546c4c",
+   "file": "tex/86cf7567b11b62f5.z"
+  },
+  "perlin.png": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "4281466fad11182c32900e6f0a26900dd609038caae867b8eafd9a6ef61243a3",
+   "file": "tex/4281466fad11182c.z"
+  },
+  "roest.jpg": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "4de82460bcd86957740adf07599053c8910b275ec2e5a2228638e036d102bc5c",
+   "file": "tex/4de82460bcd86957.z"
+  },
+  "rood.png": {
+   "width": 640,
+   "height": 480,
+   "format": 21,
+   "levels": 10,
+   "sha256": "be77cdfbbf496187104169bd3fcb726a38b8e02f93107b1994d3f48dbce1003e",
+   "file": "tex/be77cdfbbf496187.z"
+  },
+  "Shortcut to sdk.lnk": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+   "file": "tex/8a39d2abd3999ab7.z"
+  },
+  "solar.jpg": {
+   "width": 513,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "e168996380429bd2d8c356795dca92a3421ad45a8c55360e2fb33f17c7f06da2",
+   "file": "tex/e168996380429bd2.z"
+  },
+  "steen.png": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "2c9997be62e9ca202bff3ad4f155de9b3b8b934d7210e5506b432012f9fe3216",
+   "file": "tex/2c9997be62e9ca20.z"
+  },
+  "stones_b.png": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "38c359482ad14c531a6758086cb76e090cc0ff1bde91d1d43dc88cecf0dc6625",
+   "file": "tex/38c359482ad14c53.z"
+  },
+  "stpeters_probe.jpg": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "1fb1d36c67981562b82df51bab7516f602b6d00659bdfdcc59c26d86fb86cd05",
+   "file": "tex/1fb1d36c67981562.z"
+  },
+  "tegels_bump.png": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "8bf5a1e07032e1013db8f2550fd2440f806bd5c808d981946fcea6261e6b5a61",
+   "file": "tex/8bf5a1e07032e101.z"
+  },
+  "times.jpg": {
+   "width": 512,
+   "height": 512,
+   "format": 21,
+   "levels": 10,
+   "sha256": "e679fcd39f07a628701283d8b7ff3be3cc79a87865395694c684f74d839c8960",
+   "file": "tex/e679fcd39f07a628.z"
+  },
+  "uffizi_probe.jpg": {
+   "width": 256,
+   "height": 256,
+   "format": 21,
+   "levels": 9,
+   "sha256": "142d017633759e41daa94bc3a290de95d3b3d6543c6bddc3ddd619eccc4ffa17",
+   "file": "tex/142d017633759e41.z"
+  },
+  "white.png": {
+   "width": 16,
+   "height": 16,
+   "format": 21,
+   "levels": 5,
+   "sha256": "4ab894760b4d2518a56d7f03e98f1c91ddb01b915a22ef9e09ab3071e1d5cb79",
+   "file": "tex/4ab894760b4d2518.z"
+  },
+  ".\\misc\\text1.png": {
+   "width": 512,
+   "height": 100,
+   "format": 21,
+   "levels": 1,
+   "sha256": "529e5eae9f77398f8c5392e7a6301b87706ccaed078ec26f2ebbc19ce79a940b",
+   "file": "tex/529e5eae9f77398f.z"
+  },
+  ".\\misc\\text2.png": {
+   "width": 512,
+   "height": 100,
+   "format": 21,
+   "levels": 1,
+   "sha256": "7e952419e39d12a44ef667329f910c585673386426aebfbbf7e446d3426f3c42",
+   "file": "tex/7e952419e39d12a4.z"
+  },
+  ".\\misc\\text3.png": {
+   "width": 512,
+   "height": 100,
+   "format": 21,
+   "levels": 1,
+   "sha256": "6eaa30b0c7f8c792026731852ce4de64f94455a3e386788f50b0129b963e3d35",
+   "file": "tex/6eaa30b0c7f8c792.z"
+  },
+  ".\\misc\\text4.png": {
+   "width": 512,
+   "height": 100,
+   "format": 21,
+   "levels": 1,
+   "sha256": "d19131178340323bb7e6aca93e3a46814ac05f7a81e443ae9b7c6d9d3effc1f2",
+   "file": "tex/d19131178340323b.z"
+  },
+  ".\\misc\\text5.png": {
+   "width": 512,
+   "height": 100,
+   "format": 21,
+   "levels": 1,
+   "sha256": "e61493efb821dde44f6171198f232a608230bc9693940788c6faf056a0dca1f2",
+   "file": "tex/e61493efb821dde4.z"
+  },
+  ".\\misc\\Frame.png": {
+   "width": 800,
+   "height": 600,
+   "format": 21,
+   "levels": 1,
+   "sha256": "d59567b7a1c3c78f3239eb333aedd7d1fb309b2ab993c5656c959c3e4f1c50a7",
+   "file": "tex/d59567b7a1c3c78f.z"
+  },
+  ".\\misc\\Frame2.png": {
+   "width": 800,
+   "height": 600,
+   "format": 21,
+   "levels": 1,
+   "sha256": "50e1e3d51bfe84f3e5ed7aaa9dc3a9eb1848f3d0ed8514d6e11cb651c7fc7a43",
+   "file": "tex/50e1e3d51bfe84f3.z"
+  },
+  ".\\misc\\Frame3.png": {
+   "width": 800,
+   "height": 600,
+   "format": 21,
+   "levels": 1,
+   "sha256": "c533c72933ed7187fbba8211d55c311acf86053a87cdf7ffbeb1fb22a227e097",
+   "file": "tex/c533c72933ed7187.z"
+  },
+  ".\\misc\\Frame4.png": {
+   "width": 800,
+   "height": 600,
+   "format": 21,
+   "levels": 1,
+   "sha256": "511e6e856bb34d03bc9e164cede69bea381632545111c34af82e6bde4f71e51f",
+   "file": "tex/511e6e856bb34d03.z"
+  },
+  "windowsa.png": {
+   "width": 28,
+   "height": 21,
+   "format": 21,
+   "levels": 1,
+   "sha256": "0a79203070701179c642f41829d32a1e0c213d4154f12c25f216ab37f45991c5",
+   "file": "tex/0a79203070701179.z"
+  },
+  "editor_glyphs.png": {
+   "width": 64,
+   "height": 64,
+   "format": 21,
+   "levels": 1,
+   "sha256": "4646d12a83b896829f944d6bfcded1a68e830e4e6cd1cd0deb82d83c231c28ab",
+   "file": "tex/4646d12a83b89682.z"
+  },
+  "panel_border_title.png": {
+   "width": 33,
+   "height": 33,
+   "format": 21,
+   "levels": 1,
+   "sha256": "1a5fb7f035f5bf42a52f699c338926e5c5278653a31409ada60a4eb31e5c27a7",
+   "file": "tex/1a5fb7f035f5bf42.z"
+  },
+  "layer_glyphs.png": {
+   "width": 96,
+   "height": 96,
+   "format": 21,
+   "levels": 1,
+   "sha256": "19ce305466f947049e411504fe78de7d15c60aa8c840e14e24990de315cb4939",
+   "file": "tex/19ce305466f94704.z"
+  },
+  "windowsb.png": {
+   "width": 104,
+   "height": 64,
+   "format": 21,
+   "levels": 1,
+   "sha256": "bcbc3d072a88182cf5d31020847edf570e1c902b7dacf9c5e22f84c6b5bc9274",
+   "file": "tex/bcbc3d072a88182c.z"
+  }
+ },
+ "generated": {
+  "SpecularMap_Identity": {
+   "width": 1,
+   "height": 1,
+   "format": 21,
+   "levels": 1,
+   "sha256": "6fc6f4524161c3ae0d316812d7088e3fcd372023edaea2d7821093be40ae1060"
+  },
+  "NormalMap_Identity": {
+   "width": 1,
+   "height": 1,
+   "format": 21,
+   "levels": 1,
+   "sha256": "7a0bb28ba5efddcd82da8a9c20c43e86c29e61a131ee9bd3838000266b7edf03"
+  },
+  "AttenuationMap1": {
+   "width": 256,
+   "height": 256,
+   "format": 22,
+   "levels": 9,
+   "sha256": "9cc678d6ae71bff829b1081cb7b37d21cc0a656889c637bb714903bf21377e43"
+  },
+  "AttenuationMap2": {
+   "width": 256,
+   "height": 256,
+   "format": 22,
+   "levels": 9,
+   "sha256": "15308a4fb1ee20fe333f310b4de256d3699be16bbbf4d7039be6737fb7b9e242"
+  },
+  "DiffuseMap_Identity": {
+   "width": 1,
+   "height": 1,
+   "format": 21,
+   "levels": 1,
+   "sha256": "6fc6f4524161c3ae0d316812d7088e3fcd372023edaea2d7821093be40ae1060"
+  },
+  "ReflectionMap_Identity": {
+   "width": 1,
+   "height": 1,
+   "format": 21,
+   "levels": 1,
+   "sha256": "6fc6f4524161c3ae0d316812d7088e3fcd372023edaea2d7821093be40ae1060"
+  },
+  "AmbientMap_Identity": {
+   "width": 1,
+   "height": 1,
+   "format": 21,
+   "levels": 1,
+   "sha256": "6fc6f4524161c3ae0d316812d7088e3fcd372023edaea2d7821093be40ae1060"
+  },
+  "OpacityMap_Identity": {
+   "width": 1,
+   "height": 1,
+   "format": 21,
+   "levels": 1,
+   "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+  },
+  "RefractionMap_Identity": {
+   "width": 1,
+   "height": 1,
+   "format": 21,
+   "levels": 1,
+   "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+  }
+ },
+ "shaders": [
+  {
+   "source": "Ambient.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/ed58d783.bin"
+  },
+  {
+   "source": "Ambient.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/830a1964.bin"
+  },
+  {
+   "source": "Blur.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/ba1ce176.bin"
+  },
+  {
+   "source": "Blur.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/1ec6dbf7.bin"
+  },
+  {
+   "source": "Ortho.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/14012da3.bin"
+  },
+  {
+   "source": "BorderOverlay.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/9f492cfb.bin"
+  },
+  {
+   "source": "Color.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/a2cedb58.bin"
+  },
+  {
+   "source": "Color.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/d96f351e.bin"
+  },
+  {
+   "source": "Console.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/3def2042.bin"
+  },
+  {
+   "source": "Copy.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/a6dfa739.bin"
+  },
+  {
+   "source": "Debug.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/1a867768.bin"
+  },
+  {
+   "source": "Debug.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/dddeea4c.bin"
+  },
+  {
+   "source": "Font.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/38d9ccb2.bin"
+  },
+  {
+   "source": "Overlay.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/99eb655e.bin"
+  },
+  {
+   "source": "Interaction.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/1535f006.bin"
+  },
+  {
+   "source": "Interaction.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/c3996244.bin"
+  },
+  {
+   "source": "Interface.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/68db4e53.bin"
+  },
+  {
+   "source": "Interface.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/85e60088.bin"
+  },
+  {
+   "source": "Mosaic.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/0a843bc4.bin"
+  },
+  {
+   "source": "Mosaic1.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/2e425f36.bin"
+  },
+  {
+   "source": "Particle.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/d8e7d6b1.bin"
+  },
+  {
+   "source": "Particle.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/85e60088.bin"
+  },
+  {
+   "source": "Particle2.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/e44c1dd3.bin"
+  },
+  {
+   "source": "RadialBlur.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/409e6eec.bin"
+  },
+  {
+   "source": "Scanline.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/ddccebda.bin"
+  },
+  {
+   "source": "Shadow.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/731d913f.bin"
+  },
+  {
+   "source": "Shadow.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/3d0005ff.bin"
+  },
+  {
+   "source": "ShadowBuffer.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/3a65437a.bin"
+  },
+  {
+   "source": "ShadowBuffer.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/84f1bc18.bin"
+  },
+  {
+   "source": "Subtract.psh",
+   "macros": "",
+   "profile": "ps_2_0",
+   "file": "shaders/acc9cc2e.bin"
+  },
+  {
+   "source": "TColor.vsh",
+   "macros": "",
+   "profile": "vs_1_0",
+   "file": "shaders/fde1f725.bin"
+  },
+  {
+   "source": "Interaction.vsh",
+   "macros": "ENABLE_AMBIENTMAP=1 ENABLE_DIFFUSEMAP=1 ENABLE_NORMALMAP=1 ENABLE_SPECULARMAP=1",
+   "profile": "vs_1_0",
+   "file": "shaders/1535f006.bin"
+  },
+  {
+   "source": "Interaction.psh",
+   "macros": "ENABLE_AMBIENTMAP=1 ENABLE_DIFFUSEMAP=1 ENABLE_NORMALMAP=1 ENABLE_SPECULARMAP=1",
+   "profile": "ps_2_0",
+   "file": "shaders/c3996244.bin"
+  }
+ ],
+ "files": [
+  "demo.xml",
+  "config.xml",
+  "misc/credits1.png",
+  "misc/credits2.png",
+  "misc/credits3.png",
+  "misc/credits4.png",
+  "misc/credits5.png",
+  "scenes/Hedra01.surf",
+  "scenes/Hedra02.surf",
+  "scenes/Hedra03.surf",
+  "scenes/Squidy2.xml",
+  "scenes/environment.xml",
+  "scenes/squidy1.xml",
+  "materials/Environment.xml",
+  "materials/Green.xml",
+  "materials/Harmonics.xml",
+  "materials/Plane.xml",
+  "materials/Plasma.xml",
+  "materials/Sphere.xml",
+  "materials/Squid.xml",
+  "materials/Tunnel.xml",
+  "materials/Twist.xml",
+  "materials/Ugly.xml",
+  "materials/shadowplane.xml",
+  "oggs/loading.ogg",
+  "oggs/verdammt.ogg"
+ ],
+ "pcm": {
+  "file": "pcm-left.z",
+  "frames": 6814200,
+  "rate": 44100,
+  "sha256": "b71b7241bb329b13c52cc2585e0388d3aa2d719a329896f4b2242d6400935c25",
+  "sourceSha256": "24a1a83962c9fd3fc7747f5f758518ccec7c2f7f5050e4120036ca6a5b5c59d6"
+ }
+}

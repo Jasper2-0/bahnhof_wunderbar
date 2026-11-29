@@ -1,0 +1,76 @@
+<Scene Name="MaxScene">
+  <Material Name="Default" Shader="blinn" Transparent="false" DepthBufferMode="On" BlendMode="Replace" CullMode="None">
+    <AmbientColor R="0.2" G="0.2" B="0.2" A="0.2"/>
+    <DiffuseColor R="1" G="1" B="1" A="1"/>
+    <SpecularColor R="1" G="1" B="1" A="1"/>
+    <Shininess>4</Shininess>
+    <AmbientMap Name="Ambient">
+      <Texture Name="AmbientMap_Identity" Levels="0" Usage="unknown" Width="1" Height="1"/>
+      <MagFilter>linear</MagFilter>
+      <MinFilter>linear</MinFilter>
+      <MipmapFilter>linear</MipmapFilter>
+      <AddressMode_U>wrap</AddressMode_U>
+      <AddressMode_V>wrap</AddressMode_V>
+      <AddressMode_W>wrap</AddressMode_W>
+    </AmbientMap>
+    <DiffuseMap Name="Diffuse">
+      <Texture Name="DiffuseMap_Identity" Levels="0" Usage="unknown" Width="1" Height="1"/>
+      <MagFilter>linear</MagFilter>
+      <MinFilter>linear</MinFilter>
+      <MipmapFilter>linear</MipmapFilter>
+      <AddressMode_U>wrap</AddressMode_U>
+      <AddressMode_V>wrap</AddressMode_V>
+      <AddressMode_W>wrap</AddressMode_W>
+    </DiffuseMap>
+    <SpecularMap Name="Specular">
+      <Texture Name="SpecularMap_Identity" Levels="0" Usage="unknown" Width="1" Height="1"/>
+      <MagFilter>linear</MagFilter>
+      <MinFilter>linear</MinFilter>
+      <MipmapFilter>linear</MipmapFilter>
+      <AddressMode_U>wrap</AddressMode_U>
+      <AddressMode_V>wrap</AddressMode_V>
+      <AddressMode_W>wrap</AddressMode_W>
+    </SpecularMap>
+    <NormalMap Name="Normal">
+      <Texture Name="NormalMap_Identity" Levels="0" Usage="unknown" Width="1" Height="1"/>
+      <MagFilter>linear</MagFilter>
+      <MinFilter>linear</MinFilter>
+      <MipmapFilter>linear</MipmapFilter>
+      <AddressMode_U>wrap</AddressMode_U>
+      <AddressMode_V>wrap</AddressMode_V>
+      <AddressMode_W>wrap</AddressMode_W>
+    </NormalMap>
+    <ReflectionMap Name="Reflection">
+      <Texture Name="ReflectionMap_Identity" Levels="0" Usage="unknown" Width="1" Height="1"/>
+      <MagFilter>linear</MagFilter>
+      <MinFilter>linear</MinFilter>
+      <MipmapFilter>linear</MipmapFilter>
+      <AddressMode_U>wrap</AddressMode_U>
+      <AddressMode_V>wrap</AddressMode_V>
+      <AddressMode_W>wrap</AddressMode_W>
+    </ReflectionMap>
+    <BumpTexMatrixS X="1" Y="0" Z="0" W="0"/>
+    <BumpTexMatrixT X="0" Y="1" Z="0" W="0"/>
+    <AmbientTexMatrixS X="1" Y="0" Z="0" W="0"/>
+    <AmbientTexMatrixT X="0" Y="1" Z="0" W="0"/>
+    <DiffuseTexMatrixS X="1" Y="0" Z="0" W="0"/>
+    <DiffuseTexMatrixT X="0" Y="1" Z="0" W="0"/>
+    <SpecularTexMatrixS X="1" Y="0" Z="0" W="0"/>
+    <SpecularTexMatrixT X="0" Y="1" Z="0" W="0"/>
+  </Material>
+  <Root Name="MaxScene" Type="dummy">
+    <Position X="0" Y="0" Z="0"/>
+    <Rotation X="0" Y="0" Z="0"/>
+    <Scale X="1" Y="1" Z="1"/>
+    <Node Name="Hedra02" Type="model" CastShadow="true">
+      <Position X="0.2849" Y="0" Z="-0.854701"/>
+      <Rotation X="0" Y="0" Z="0"/>
+      <Scale X="1.20317" Y="1.20317" Z="1.20317"/>
+      <Surface Type="triangle_list" NumVertices="5904" NumIndices="36000">
+        <BoundSphere Radius="0">
+          <Center X="0" Y="0" Z="0"/>
+        </BoundSphere>
+      </Surface>
+    </Node>
+  </Root>
+</Scene>

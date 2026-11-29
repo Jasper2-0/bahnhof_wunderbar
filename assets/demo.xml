@@ -1,0 +1,192 @@
+<Timeline>
+  <SpectrumBinding Min="0" Max="0.6" Frequency="0">
+    <Param Effect="Ich lieb dich" Name="Hop" Type="Float"/>
+  </SpectrumBinding>
+  <SpectrumBinding Min="0" Max="0.605519" Frequency="0">
+    <Param Effect="Ich brauch dich" Name="Hop" Type="Float"/>
+  </SpectrumBinding>
+  <SpectrumBinding Min="0" Max="0.74604" Frequency="0">
+    <Param Effect="Flash" Name="Strength" Type="Float"/>
+  </SpectrumBinding>
+  <SpectrumBinding Min="0" Max="0.843127" Frequency="0">
+    <Param Effect="Plasma" Name="Height" Type="Float"/>
+  </SpectrumBinding>
+  <SpectrumBinding Min="0" Max="1" Frequency="0">
+    <Param Effect="Plasma" Name="Radius 2" Type="Float"/>
+  </SpectrumBinding>
+  <SpectrumBinding Min="0" Max="304.037" Frequency="0">
+    <Param Effect="Squidy" Name="Punch" Type="Float"/>
+  </SpectrumBinding>
+  <SpectrumBinding Min="0" Max="37.5575" Frequency="0">
+    <Param Effect="Environment" Name="Punch" Type="Float"/>
+  </SpectrumBinding>
+  <Layer Name="Effect" Active="true">
+    <Event StartTime="0.41122" StopTime="38.593" Effect="UglyObject"/>
+    <Event StartTime="38.593" StopTime="57.8894" Effect="Environment"/>
+    <Event StartTime="57.8894" StopTime="77.1859" Effect="StaticTunnel"/>
+    <Event StartTime="77.2185" StopTime="94.0704" Effect="Plasma"/>
+    <Event StartTime="123.015" StopTime="132.663" Effect="Squidy"/>
+    <Event StartTime="147.187" StopTime="152.864" Effect="UglyObject"/>
+    <Event StartTime="132.663" StopTime="147.124" Effect="Plasma"/>
+    <Event StartTime="94.0704" StopTime="113.367" Effect="StaticTunnel"/>
+    <SubLayer Name="" Active="true">
+      <Interpolation StartTime="71.5226" StopTime="77.1859" Type="Linear">
+        <Param Effect="Environment" Name="Camera Target" Type="Vector3"/>
+        <StartValue X="0" Y="0" Z="0"/>
+        <StopValue X="0" Y="150" Z="0"/>
+      </Interpolation>
+      <Interpolation StartTime="38.7558" StopTime="41.919" Type="Linear">
+        <Param Effect="Environment" Name="Camera Target" Type="Vector3"/>
+        <StartValue X="0" Y="0" Z="0"/>
+        <StopValue X="0" Y="0" Z="0"/>
+      </Interpolation>
+      <Interpolation StartTime="0.531423" StopTime="11.1598" Type="Linear" StartValue="0.557098" StopValue="22.8412">
+        <Param Effect="UglyObject" Name="Target" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="77.1859" StopTime="94.0704" Type="Linear" StartValue="1.00975" StopValue="1.00975">
+        <Param Effect="Plasma" Name="Height" Type="Float"/>
+      </Interpolation>
+    </SubLayer>
+    <SubLayer Name="" Active="true">
+      <Interpolation StartTime="0.404894" StopTime="11.5394" Type="Linear" StartValue="11.6992" StopValue="45.1253">
+        <Param Effect="UglyObject" Name="Pos" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="77.2185" StopTime="94.0387" Type="Linear" StartValue="0.194986" StopValue="0.208914">
+        <Param Effect="Plasma" Name="Radius 2" Type="Float"/>
+      </Interpolation>
+    </SubLayer>
+    <SubLayer Name="" Active="true">
+      <Interpolation StartTime="77.3797" StopTime="94.0704" Type="Linear" StartValue="0.362117" StopValue="0.389972">
+        <Param Effect="Plasma" Name="Radius 1" Type="Float"/>
+      </Interpolation>
+    </SubLayer>
+  </Layer>
+  <Layer Name="Bright" Active="true">
+    <Event StartTime="0.28469" StopTime="2.57022" Effect="Brightness"/>
+    <Event StartTime="30.1392" StopTime="38.593" Effect="Mosaic"/>
+    <Event StartTime="38.593" StopTime="57.8894" Effect="Morpher"/>
+    <Event StartTime="57.8894" StopTime="77.1236" Effect="Harmonics"/>
+    <Event StartTime="77.2185" StopTime="94.0704" Effect="Glow"/>
+    <Event StartTime="113.367" StopTime="123.015" Effect="BlobTunnel"/>
+    <Event StartTime="123.015" StopTime="132.663" Effect="Greets"/>
+    <Event StartTime="148.643" StopTime="152.864" Effect="Brightness"/>
+    <SubLayer Name="" Active="true">
+      <Interpolation StartTime="0.28469" StopTime="2.57022" Type="Linear" StartValue="0" StopValue="1">
+        <Param Effect="Brightness" Name="Value" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="30.1392" StopTime="36.3391" Type="Linear" StartValue="0" StopValue="1">
+        <Param Effect="Mosaic" Name="X Mosaic" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="97.6044" StopTime="97.6044" Type="Linear" StartValue="0.97493" StopValue="3.27298">
+        <Param Effect="Harmonics" Name="Movement" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="57.8659" StopTime="74.0616" Type="Linear" StartValue="1.04457" StopValue="1.54596">
+        <Param Effect="Harmonics" Name="Strengt" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="148.643" StopTime="152.864" Type="Linear" StartValue="1" StopValue="0">
+        <Param Effect="Brightness" Name="Value" Type="Float"/>
+      </Interpolation>
+    </SubLayer>
+    <SubLayer Name="" Active="true">
+      <Interpolation StartTime="97.6044" StopTime="97.6044" Type="Linear" StartValue="1.04457" StopValue="2.64624">
+        <Param Effect="Harmonics" Name="Displace 2" Type="Float"/>
+      </Interpolation>
+    </SubLayer>
+    <SubLayer Name="" Active="true">
+      <Interpolation StartTime="97.6044" StopTime="97.6044" Type="Linear" StartValue="1.67131" StopValue="3.83008">
+        <Param Effect="Harmonics" Name="Displace 3" Type="Float"/>
+      </Interpolation>
+    </SubLayer>
+    <SubLayer Name="" Active="true">
+      <Interpolation StartTime="97.6044" StopTime="97.6044" Type="Linear" StartValue="0" StopValue="1.58774">
+        <Param Effect="Harmonics" Name="Strengt" Type="Float"/>
+      </Interpolation>
+    </SubLayer>
+    <SubLayer Name="" Active="true"/>
+  </Layer>
+  <Layer Name="Effect" Active="true">
+    <Event StartTime="19.7653" StopTime="28.6432" Effect="Wunderbar"/>
+    <Event StartTime="94.0704" StopTime="95.5779" Effect="Ich lieb dich"/>
+    <Event StartTime="95.8646" StopTime="96.7839" Effect="Ich lieb dich"/>
+    <Event StartTime="98.593" StopTime="99.799" Effect="Ich brauch dich"/>
+    <Event StartTime="100.594" StopTime="101.608" Effect="Ich brauch dich"/>
+    <Event StartTime="103.56" StopTime="104.766" Effect="Ich will dich"/>
+    <Event StartTime="105.528" StopTime="106.116" Effect="Ich will dich"/>
+    <Event StartTime="107.337" StopTime="107.94" Effect="Ich will dich"/>
+    <Event StartTime="108.321" StopTime="109.146" Effect="Verlieren"/>
+    <Event StartTime="113.367" StopTime="123.015" Effect="Radial blur"/>
+    <Event StartTime="132.663" StopTime="133.869" Effect="Ich lieb dich"/>
+    <Event StartTime="134.171" StopTime="135.377" Effect="Ich lieb dich"/>
+    <Event StartTime="137.232" StopTime="138.185" Effect="Ich brauch dich"/>
+    <Event StartTime="139.296" StopTime="139.899" Effect="Ich brauch dich"/>
+    <Event StartTime="142.01" StopTime="143.216" Effect="Ich will dich"/>
+    <Event StartTime="144.121" StopTime="144.724" Effect="Ich will dich"/>
+    <Event StartTime="145.93" StopTime="146.533" Effect="Ich will dich"/>
+    <SubLayer Name="" Active="true">
+      <Interpolation StartTime="19.7653" StopTime="21.781" Type="Linear" StartValue="0" StopValue="1">
+        <Param Effect="Wunderbar" Name="Intensity" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="113.184" StopTime="115.209" Type="Linear" StartValue="0.0417827" StopValue="1">
+        <Param Effect="Plasma" Name="Radius 1" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="126.723" StopTime="130.645" Type="Linear" StartValue="1" StopValue="0">
+        <Param Effect="Plasma" Name="Radius 1" Type="Float"/>
+      </Interpolation>
+    </SubLayer>
+    <SubLayer Name="" Active="true">
+      <Interpolation StartTime="115.082" StopTime="119.384" Type="Linear" StartValue="0" StopValue="0.793872">
+        <Param Effect="Plasma" Name="Radius 2" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="124.192" StopTime="130.519" Type="Linear" StartValue="0.696379" StopValue="0.194986">
+        <Param Effect="Plasma" Name="Radius 2" Type="Float"/>
+      </Interpolation>
+    </SubLayer>
+  </Layer>
+  <Layer Name="Flash" Active="true">
+    <Event StartTime="18.995" StopTime="38.593" Effect="Flash"/>
+    <Event StartTime="96.4824" StopTime="97.0854" Effect="Nicht"/>
+    <Event StartTime="101.387" StopTime="101.91" Effect="Nicht"/>
+    <Event StartTime="106.131" StopTime="106.734" Effect="Nicht"/>
+    <Event StartTime="108.02" StopTime="108.321" Effect="Nicht"/>
+    <Event StartTime="135.075" StopTime="135.678" Effect="Nicht"/>
+    <Event StartTime="139.948" StopTime="140.551" Effect="Nicht"/>
+    <Event StartTime="144.724" StopTime="145.327" Effect="Nicht"/>
+    <Event StartTime="146.533" StopTime="147.033" Effect="Nicht"/>
+    <SubLayer Name="" Active="true">
+      <Interpolation StartTime="58.1425" StopTime="60.9026" Type="Linear" StartValue="0" StopValue="0.05">
+        <Param Effect="Radial blur" Name="Zoom Factor" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="60.9026" StopTime="80.2615" Type="Linear" StartValue="0.05" StopValue="0.05">
+        <Param Effect="Radial blur" Name="Zoom Factor" Type="Float"/>
+      </Interpolation>
+    </SubLayer>
+  </Layer>
+  <Layer Name="Layer" Active="true">
+    <Event StartTime="38.593" StopTime="57.8894" Effect="Glow"/>
+    <Event StartTime="75.8267" StopTime="77.1859" Effect="Brightness"/>
+    <Event StartTime="58.8823" StopTime="73.8693" Effect="Blur"/>
+    <Event StartTime="73.8693" StopTime="75.6784" Effect="Blur"/>
+    <Event StartTime="147.024" StopTime="148.009" Effect="Verlieren"/>
+    <SubLayer Name="" Active="true">
+      <Interpolation StartTime="101.409" StopTime="114.441" Type="Linear" StartValue="0" StopValue="1">
+        <Param Effect="Blur" Name="Strength" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="59.0004" StopTime="62.4167" Type="Linear" StartValue="0" StopValue="0.376045">
+        <Param Effect="Blur" Name="Strength" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="62.4167" StopTime="73.8693" Type="Linear" StartValue="0.376045" StopValue="0.543175">
+        <Param Effect="Blur" Name="Strength" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="73.8693" StopTime="75.6784" Type="Linear" StartValue="0.389972" StopValue="0">
+        <Param Effect="Blur" Name="Strength" Type="Float"/>
+      </Interpolation>
+      <Interpolation StartTime="75.8583" StopTime="77.1859" Type="Linear" StartValue="1" StopValue="0">
+        <Param Effect="Brightness" Name="Value" Type="Float"/>
+      </Interpolation>
+    </SubLayer>
+    <SubLayer Name="" Active="true"/>
+  </Layer>
+  <Layer Name="Layer" Active="true">
+    <Event StartTime="38.593" StopTime="57.8895" Effect="Frame4"/>
+  </Layer>
+</Timeline>
