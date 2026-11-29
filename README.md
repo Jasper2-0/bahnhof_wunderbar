@@ -61,10 +61,12 @@ Press `f` for fullscreen — on a laptop that is what actually buys the pixels.
 
 ## Original credits
 
-The Pouet record credits **skrebbel** with code, music and graphics. That describes
-the original production; this reconstruction does not claim its authors'
-endorsement. The original executable, artwork, design, text and music remain the
-property of Bahnhof and their credited authors.
+Code by **bälle** & **blöckchen**, graphics by **mädchen**, music by **skrebbel**.
+Bahnhof is the joke-production alter ego of the Dutch group Solar; Pouet and Demozoo
+credit skrebbel alone for everything, which is not right. These names describe the
+original production; this reconstruction does not claim its authors' endorsement.
+The original executable, artwork, design, text and music remain the property of
+Solar/Bahnhof and their credited authors.
 
 ## Licence
 
