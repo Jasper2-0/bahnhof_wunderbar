@@ -53,8 +53,11 @@ Press `f` for fullscreen — on a laptop that is what actually buys the pixels.
   against the original's own frames under Wine, at 26 instants, not continuously.
 - Particle magnets, collision and cull planes are implemented from the code but no
   effect creates one, so nothing exercises them.
-- The music is decoded by your browser; the spectrum-driven parameters use the
-  original's own decoded track, shipped as `assets/pcm-left.z`.
+- The music is decoded by your browser, and the spectrum that drives some effect
+  parameters is computed from that decode. The original's own decoder produced
+  slightly different samples: at the recorded instants the resulting level differs
+  by up to about 1.5e-6, which no one can see but which the verification does not
+  accept, so the gates run on the original's decoded track (not shipped, 12 MB).
 
 ## Original credits
 
