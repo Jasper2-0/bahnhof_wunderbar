@@ -47,12 +47,17 @@ export class Demo {
     this.finished = false;
   }
 
-  async init() {
+  // onProgress(fraction in [0, 0.9], label): for the page's loading bar only. It observes
+  // the load and changes nothing in it — same fetches, same construction order.
+  async init(onProgress = () => {}) {
+    onProgress(0, 'reading the manifest');
     await this.assets.init();
+    onProgress(0.03, 'compiling shaders');
     // the original runs on a case-insensitive file system
     this.files = new Map(this.assets.manifest.files.map((p) => [p.toLowerCase(), p]));
     this.textures = new TextureManager(this.device, this.assets);
     this.renderer = await new Renderer(this.device, this.textures, this.assets).init();
+    onProgress(0.12, 'decoding the soundtrack');
     // post-processing (engine/postfx.js) — before the effects: the filter effects build their filters at construction
     this.postfx = new PostFX(this.device, this.textures, this.renderer);
     this.postfx.remasterScale = this.remasterScale;
@@ -71,8 +76,13 @@ export class Demo {
       this.spectrumPCM = st;
     }
     this.spectrum = (now) => spectrumLevel(this.spectrumPCM, this.soundtrack.source ? this.soundtrack.cursorFrames() : modelCursorFrames(now));
+    onProgress(0.3, 'building effects');
     this.effects = [];
-    for (const make of EFFECTS) this.effects.push(await make(this));
+    for (const make of EFFECTS) {
+      const e = await make(this);
+      this.effects.push(e);
+      onProgress(0.3 + 0.6 * (this.effects.length / EFFECTS.length), `building effects · ${e.name} (${this.effects.length}/${EFFECTS.length})`);
+    }
     const byName = new Map(this.effects.map((e) => [e.name, e]));
     this.manager = new EffectManager(this.timelineText ?? await this.text('demo.xml'), byName, (l) => this.log.push(l));
     return this;

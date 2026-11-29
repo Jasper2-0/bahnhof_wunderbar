@@ -30,6 +30,15 @@ export function scheduleTo(t) {
 // REMASTER (default): render at the canvas's on-screen size in device pixels, 4:3, from
 // 800x600 up to 2880x2160. ?scale=1 is the original 800x600 frame, exactly as verified;
 // ?scale=<n> forces (800n x 600n). The inspector (?inspect=1) always runs at scale 1.
+// the loading bar (index.html #bar, #status): a fraction and what is happening
+const bar = document.querySelector('#bar > i');
+function progress(fraction, label) {
+  const pct = Math.round(Math.min(1, fraction) * 100);
+  if (bar) bar.style.width = `${pct}%`;
+  if (fraction < 1) { startEl.textContent = `loading ${pct}%`; status.textContent = label; }
+}
+const nextPaint = () => new Promise((r) => requestAnimationFrame(() => r()));
+
 function renderScale() {
   if (params.has('inspect')) return 1;
   if (params.has('scale')) return Number(params.get('scale'));
@@ -39,7 +48,7 @@ function renderScale() {
 
 async function boot() {
   const scale = renderScale();
-  const demo = await new Demo(canvas, { assetBase: './assets/', scale }).init();
+  const demo = await new Demo(canvas, { assetBase: './assets/', scale }).init(params.has('inspect') ? undefined : progress);
   window.__wunderbar = demo;
   if (params.has('inspect')) {
     document.documentElement.classList.add('headless');
@@ -49,7 +58,15 @@ async function boot() {
   }
   // THE TITLE BACKGROUND: the show itself at 45 s, rendered through the oracle schedule and
   // left on the canvas (index.html dims it). play() resets the show before it starts.
-  demo.run(scheduleTo(45));
+  // Same frames as demo.run(scheduleTo(45)), in chunks, so the loading bar can move.
+  const clocks = scheduleTo(45);
+  demo.frame(0);
+  for (let i = 0; i < clocks.length; i++) {
+    demo.frame(clocks[i]);
+    if (i % 8 === 7) { progress(0.9 + 0.1 * (i / clocks.length), 'rendering the title frame'); await nextPaint(); }
+  }
+  progress(1, 'ready');
+  document.body.classList.add('ready');
   const w = demo.device.width; const h = demo.device.height;
   status.textContent = w === 800
     ? 'click to start — 800x600 (original)'

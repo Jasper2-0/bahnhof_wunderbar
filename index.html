@@ -29,6 +29,9 @@
      engine at load and left on the canvas, then dimmed so the title reads over it. No
      poster asset to ship or keep in sync. */
   body:not(.playing) canvas { opacity: .7; filter: grayscale(.3) brightness(.85) contrast(.95); }
+  /* hidden while the title frame is being rendered, then faded in once (body.ready) */
+  body:not(.ready):not(.playing) canvas { opacity: 0; transition: none; }
+  body.ready:not(.playing) canvas { transition: opacity 1.4s ease, filter .6s ease; }
 
   /* THE LAUNCHER: over the canvas, fades out on start, back at the end. */
   #launch {
@@ -52,7 +55,7 @@
   .crew b { color: var(--ink); font-weight: 500; }
 
   #start {
-    margin-top: 26px; padding: 11px 30px; cursor: pointer;
+    margin-top: 26px; padding: 11px 30px; cursor: pointer; min-width: 13.5em;
     background: transparent; color: var(--ink);
     border: 1px solid var(--line); border-radius: 3px;
     font: inherit; letter-spacing: .16em; text-transform: uppercase;
@@ -61,7 +64,27 @@
   #start:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
   #start:disabled { opacity: .45; cursor: default; }
 
-  #status { color: var(--dim); margin-top: 12px; font-size: 12px; min-height: 1.55em; }
+  #status { color: var(--dim); margin-top: 10px; font-size: 12px; min-height: 1.55em; }
+
+  /* THE LOADING BAR: real progress (manifest, shaders, soundtrack, the 26 effects and their
+     textures, then the title frame), not a spinner. A sheen runs along the filled part while
+     it loads; the bar fades once the show is ready. */
+  #bar { margin-top: 18px; width: min(320px, 62vw); height: 2px; background: var(--line);
+         overflow: hidden; transition: opacity .6s ease .3s; }
+  #bar > i { display: block; position: relative; height: 100%; width: 0; overflow: hidden;
+             background: var(--accent); transition: width .35s cubic-bezier(.2,.7,.2,1); }
+  #bar > i::after { content: ""; position: absolute; inset: 0; width: 60px;
+                    background: linear-gradient(90deg, transparent, rgba(255,250,220,.85), transparent);
+                    animation: sheen 1.3s linear infinite; }
+  @keyframes sheen { from { transform: translateX(-60px); } to { transform: translateX(320px); } }
+  body.ready #bar { opacity: 0; }
+  body.ready #bar > i::after { animation: none; }
+  /* while loading, the button breathes instead of sitting there disabled */
+  body:not(.ready) #start { animation: breathe 2.4s ease-in-out infinite; }
+  @keyframes breathe { 50% { border-color: var(--accent); color: var(--accent); } }
+  @media (prefers-reduced-motion: reduce) {
+    #bar > i::after, body:not(.ready) #start { animation: none; }
+  }
   .keys { color: var(--dim); margin-top: 16px; font-size: 12px; }
   .keys kbd { color: var(--ink); border: 1px solid var(--line); border-radius: 3px;
               padding: 1px 6px; margin: 0 1px; font: inherit; font-size: 11px; }
@@ -84,6 +107,7 @@
   <div class="crew">code <b>bälle</b>&nbsp;&amp;&nbsp;<b>blöckchen</b> &middot; graphics <b>mädchen</b> &middot; music <b>skrebbel</b></div>
 
   <button id="start" disabled>loading&hellip;</button>
+  <div id="bar"><i></i></div>
   <div id="status">loading&hellip;</div>
 
   <div class="keys"><kbd>f</kbd> fullscreen &middot; <kbd>space</kbd> start</div>
